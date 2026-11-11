@@ -1235,6 +1235,7 @@ namespace GH_Toolkit_GUI
 
             // Return the normalized string without diacritics and non-alphabetic characters
             song_checksum.Text = alphanumericOnly;
+            _effectiveSongName = alphanumericOnly;
         }
 
         private string GetVenue(int venueType)
